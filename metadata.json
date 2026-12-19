@@ -1,0 +1,6 @@
+{
+  "name": "Updraft",
+  "description": "Vertical rooftop parkour climber featuring wall-jumping, spring pads, crumbling tiles, stamina orbs, and rising lava.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
